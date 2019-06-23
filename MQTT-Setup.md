@@ -25,3 +25,9 @@ You can also use any existing mqtt broker installation, but the Homey app curren
 Open Node Red: `http://<ccu ip>/addons/red`
 
 Import the required flow for Homey as a new flow by copying the json file from [here](https://github.com/twendt/homey-matic/blob/mqtt/node-red/homey-flow.json).
+
+# Enable MQTT in Homey app
+
+Go to the settings page of the Homematic app and enable the Use MQTT checkbox. Restart the app.
+
+To check that the app uses MQTT open the settings page of the Homematic app and use the the `Get Logs` button. There will be a message `Initializing MQTT CCU` for MQTT or `Initializing RPC CCU` for xmlrpc/binrpc.
