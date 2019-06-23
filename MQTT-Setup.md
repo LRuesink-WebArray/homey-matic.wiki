@@ -1,6 +1,7 @@
 # Overview
 
 By default the Homematic app for Homey uses XMLRPC and BINRPC to communicate with the CCU. Unfortunately this uses a lot of memory especially  in larger environments. It can even cause Homey to kill the app due to the amount of memory consumed.
+
 To workaround these issues it is now possible to enable MQTT as the transport protocol. However this requires some setup on the CCU and it only works with the CCU3 and RaspberryMatic. This is because the CCU does not support MQTT itself, therefore it is required to install the RedMatic addon and also the Mosquitto addon.
 
 The MQTT feature can be enabled/disabled in the app settings. A restart of the app is required for the change to take affect.
