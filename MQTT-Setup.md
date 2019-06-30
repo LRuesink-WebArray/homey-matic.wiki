@@ -14,6 +14,8 @@ The MQTT feature can be enabled/disabled in the app settings. A restart of the a
 
 Download the latest RedMatic stable release from [here](https://github.com/rdmtc/RedMatic/releases).
 
+Please open the settings page for RedMatic in the Control Panel of the CCU after the installation is complete and check if RedMatic is running. It might be required to reboot the CCU.
+
 # Install Mosquitto addon
 
 Download the latest stable release from [here](https://github.com/hobbyquaker/ccu-addon-mosquitto/releases)
@@ -28,7 +30,7 @@ Username: `Admin`
 
 Password: `<same as for CCU Web UI>`
 
-Import the required flow for Homey as a new flow by copying the json file from [here](https://github.com/twendt/homey-matic/blob/mqtt/node-red/homey-flow.json).
+Import the required flow for Homey as a new flow by copying the json file from [here](https://raw.githubusercontent.com/twendt/homey-matic/mqtt/node-red/homey-flow.json).
 
 # Enable MQTT in Homey app
 
