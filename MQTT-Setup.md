@@ -24,6 +24,10 @@ You can also use any existing mqtt broker installation, but the Homey app curren
 
 Open Node Red: `http://<ccu ip>/addons/red`
 
+Username: `Admin`
+
+Password: `<same as for CCU Web UI>`
+
 Import the required flow for Homey as a new flow by copying the json file from [here](https://github.com/twendt/homey-matic/blob/mqtt/node-red/homey-flow.json).
 
 # Enable MQTT in Homey app
