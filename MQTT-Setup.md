@@ -30,7 +30,7 @@ Username: `Admin`
 
 Password: `<same as for CCU Web UI>`
 
-Import the required flow for Homey as a new flow by copying the json file from [here](https://raw.githubusercontent.com/twendt/homey-matic/mqtt/node-red/homey-flow.json).
+Import the required flow for Homey as a new flow by copying the json file from [here](https://raw.githubusercontent.com/twendt/homey-matic/master/node-red/homey-flow.json).
 
 # Enable MQTT in Homey app
 
